@@ -1,0 +1,20 @@
+{
+  "name": "streamlit_authenticator",
+  "package": "streamlit-authenticator",
+  "version": "1.0.0",
+  "title": "مكتبة streamlit_authenticator — مكتبة streamlit_authenticator للغة APL للغة APL",
+  "description": "مكتبة streamlit_authenticator للغة APL. كلمات عربية للغة APL تلف حزمة streamlit_authenticator.",
+  "entry": "streamlit_authenticator_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "streamlit-authenticator"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "streamlit_authenticator"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-streamlit_authenticator"
+}
