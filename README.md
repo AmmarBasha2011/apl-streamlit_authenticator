@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة streamlit_authenticator للغة APL
 
 مكتبة streamlit_authenticator للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `streamlit_authenticator`.
